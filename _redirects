@@ -1,0 +1,11 @@
+# 旧文明资料页 → 新版文明总图节点。
+# 支持 _redirects 的静态主机（Netlify、Cloudflare Pages 等）会在边缘直接 301；
+# 不支持的主机仍保留旧页，但页面已加 canonical 与 noindex，搜索权重建到新版。
+/civilizations/sumer/* /atlas/mesopotamia/ 301
+/civilizations/babylonia/* /atlas/mesopotamia/ 301
+/civilizations/phoenicia/* /atlas/mesopotamia/ 301
+/civilizations/egypt/* /atlas/nile/ 301
+/civilizations/shang/* /atlas/east-asia/ 301
+/civilizations/indus-valley/* /atlas/south-asia/ 301
+/civilizations/maya-civilization/* /atlas/americas/ 301
+/civilizations/aztec/* /atlas/americas/ 301
