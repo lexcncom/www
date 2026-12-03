@@ -2,59 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>水成文 · 文字与文明</title>
-    <link>https://lexcn.com</link>
+    <link>https://lexcn.com/</link>
     <description>以文字、词源、铭文和语言接触为证据，追踪人群、政体与文明的来源和演化。从乌鲁克的泥板到今天的码位，文字是人群接触留下的化石。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:49:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lexcn.com/rss.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>阿卡德语</title>
-      <link>https://lexcn.com/languages/akkadian/</link>
-      <guid isPermaLink="true">https://lexcn.com/languages/akkadian/</guid>
-      <description>巴比伦和亚述的语言，用楔形文字写了两千年。它分为巴比伦方言和亚述方言，是古代近东的外交 lingua franca。</description>
-      <category>语言</category>
-    </item>
-    <item>
-      <title>阿拉伯字母</title>
-      <link>https://lexcn.com/scripts/arabic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/arabic/</guid>
-      <description>阿拉伯字母从纳巴泰/阿拉米字母演变而来，在 4—6 世纪逐渐成形。它从右到左书写，大多数字母在词中与前后字母相连；点号区分形状相同的字母，元音符号在初学文本和《古兰经》中出现。它随伊斯兰教传播，成为阿拉伯语、波斯语、乌尔都语等语言的书写系统。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>阿拉米字母</title>
-      <link>https://lexcn.com/scripts/aramaic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/aramaic/</guid>
-      <description>阿拉米字母从腓尼基字母借来二十二个辅音，却比腓尼基走得更远：它成了亚述、巴比伦和波斯帝国的行政文字，也分化出希伯来、叙利亚、纳巴泰和阿拉伯几大分支。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>阿兹特克</title>
-      <link>https://lexcn.com/atlas/americas/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/americas/</guid>
-      <description>阿兹特克人在特斯科科湖的岛上建起特诺奇蒂特兰，用图画、借音符号和口述传统管理一个庞大的贡赋帝国。他们没有字母表，却能把地名、人名、日期和贡品写进抄本。1521 年西班牙人攻陷都城，图画文字在殖民统治下继续使用了一代人的时间，然后慢慢退出行政舞台。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>埃及圣书字</title>
-      <link>https://lexcn.com/scripts/egyptian-hieroglyph/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/egyptian-hieroglyph/</guid>
-      <description>古埃及的图画文字同时使用表意、表音和限定符。它活了三千多年，最后一块已知铭文写于公元 394 年。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>巴比伦尼亚</title>
-      <link>https://lexcn.com/atlas/mesopotamia/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/mesopotamia/</guid>
-      <description>两河下游的巴比伦城，先后成为汉谟拉比、尼布甲尼撒和晚期天文学家的舞台。楔形文字在这里走到了终点。</description>
-      <category>文明</category>
-    </item>
     <item>
       <title>石头的密码</title>
       <link>https://lexcn.com/stories/rosetta-and-behistun/</link>
       <guid isPermaLink="true">https://lexcn.com/stories/rosetta-and-behistun/</guid>
       <description>罗塞塔石碑、贝希斯敦铭文、线形 B 泥板。三块石头的共同点不是“神秘”，而是它们都留下了同一段话的两种或三种写法。破译不是灵光一闪，是把专名、词频、语法和一点点运气拼在一起。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>一个建筑师读懂了爱琴海</title>
@@ -62,6 +21,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ventris-linear-b/</guid>
       <description>线形 B 写在希腊大陆和克里特岛的泥板上，符号像希腊字母的远亲，却没人知道它写什么。伊文思认为它不是希腊语，学界跟着他走了几十年。1952 年，一个没有大学教职的英国建筑师，用统计表和一张张试读卡，证明它写的是希腊语的一种早期形式。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>国王的名字是一道方程</title>
@@ -69,6 +29,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/maya-names/</guid>
       <description>玛雅石碑上刻满了人脸、神像和几何符号。19 世纪的学者以为那是日历和神谱，不是真正的文字。20 世纪，一群学者发现这些符号可以表音，可以把人名、地名和事件拼出来。玛雅的国王、王后和战争，才从石头上重新开口。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>印度河印章：四百个符号，为什么一句也读不出</title>
@@ -76,6 +37,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/indus-script/</guid>
       <description>印度河文明留下四千多件带字实物，大多数是几厘米见方的印章。符号有四百个左右，最长的文本也只有二十多个符号。没有双语对照，没有长篇文书，也没有人知道他们说的是哪种语言。三个条件同时缺失，让印度河文字成了世界上最难读的“几乎可读”的文字。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>线形 A：米诺斯的账本，没人读得懂</title>
@@ -83,6 +45,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/linear-a/</guid>
       <description>克里特岛出土过两种线形文字：线形 A 和线形 B。线形 B 在 1952 年被文特里斯破译，证明它是希腊语；线形 A 更早，符号更多，语言却不是希腊语。它留下了账本、祭酒公式、印章，却至今没有一篇被普遍接受的释读。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>朗格朗格：复活节岛的木板</title>
@@ -90,6 +53,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/rongorongo/</guid>
       <description>复活节岛（拉帕努伊）出土过二十多块刻满符号的木板，当地人称“朗格朗格”（rongorongo）。符号排列成行，读法可能像牛耕式一样来回转折。传教士、奴隶贩子、疾病摧毁了岛上的识字传统；今天，没有人能确定这些木板写的是什么。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>伏尼契手稿：一本没有人读过的书</title>
@@ -97,6 +61,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/voynich/</guid>
       <description>伏尼契手稿是一本 15 世纪的羊皮纸抄本，约 240 页，写满一种未知文字，配着植物、天文、浴池、药瓶的插图。它被无数人宣称破译，却没有一种解释被学界普遍接受。它可能是密码、构造语言、失传语言，也可能是一场精心制作的骗局。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>原始埃兰：账本上的符号，还没有声音</title>
@@ -104,6 +69,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/proto-elamite/</guid>
       <description>公元前 3100 年左右，伊朗西南部的苏萨出现了“原始埃兰”文字。它用数字、象形符号和抽象符号记录账目、物资、劳动力。它比美索不达米亚的楔形文字更简洁，也更难破译：符号数量少，文本短，没有双语对照，语言可能是孤立的埃兰语。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>商博良的对手：罗塞塔石碑前的三个人</title>
@@ -111,6 +77,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/champollion-rivals/</guid>
       <description>罗塞塔石碑出土以后，欧洲学者都想第一个读出埃及圣书字。英国医生托马斯·杨读出了世俗体的部分字母，法国学者商博良在 1822 年宣布圣书字有表音成分。两人隔着海峡通信、竞争、互相引用，也互相不服。石碑上的三种文字，成了一面照出学术优先权、民族荣誉和个人执念的镜子。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>贝希斯敦：一个英国军官，把自己吊在悬崖上抄字</title>
@@ -118,27 +85,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/rawlinson-cliff/</guid>
       <description>1835 年，英国军官亨利·罗林森在伊朗西部看到贝希斯敦悬崖上的楔形文字。他把自己吊在崖壁上，用纸和石膏复制铭文，前后持续十几年。这份铭文用波斯、埃兰、巴比伦三种文字写成，是破译楔形文字的第二把钥匙。罗林森不是书斋学者，他是士兵、外交官、帝国代理人；他的发现，既改变了亚述学，也改变了帝国对古物的占有方式。</description>
       <category>石头的密码</category>
-    </item>
-    <item>
-      <title>从 ASCII 到 emoji</title>
-      <link>https://lexcn.com/stories/unicode-and-emoji/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/unicode-and-emoji/</guid>
-      <description>计算机只认识 0 和 1。为了让文字进入机器，人类先发明了 ASCII，又为汉字发明了各种编码，最后用 Unicode 把世界上的字符放进同一张表。但“统一”从来不是技术问题，它也是一场关于谁的字算标准的谈判。</description>
-      <category>编码时代</category>
-    </item>
-    <item>
-      <title>哥特字母</title>
-      <link>https://lexcn.com/scripts/gothic-script/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/gothic-script/</guid>
-      <description>4 世纪，哥特主教乌尔菲拉为翻译《圣经》，用希腊字母、拉丁字母和卢恩字母拼出一套哥特字母。它从左到右书写，有 27 个字母，能表示哥特语特有的辅音。哥特语后来消亡，但《银色圣经》等抄本保存了这套字母。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>汉字</title>
-      <link>https://lexcn.com/scripts/chinese-characters/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/chinese-characters/</guid>
-      <description>从甲骨文到今天，汉字换了字体、换了写法、换了媒介，但系统没有断。它是世界上仍在使用的最古老的文字传统之一。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>科伯的卡片：线形 B 破译前，一个没有终身教职的女人</title>
@@ -146,6 +93,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/kober-grid/</guid>
       <description>爱丽丝·科伯是布鲁克林学院的一位古典学教授，没有终身教职，工资低，课多。她在 1940 年代用一套卡片，把线形 B 的符号分组、找变格、建立语音网格。她死在 1950 年，比文特里斯的破译早两年。今天人们说“文特里斯破译了线形 B”，但那张破译表格的骨架，是科伯一根一根搭起来的。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>克诺索斯的仓库：线形 B 泥板为什么被烧硬了</title>
@@ -153,6 +101,23 @@
       <guid isPermaLink="true">https://lexcn.com/stories/knossos-archive/</guid>
       <description>克里特岛克诺索斯的米诺斯宫殿，在公元前 1400 年左右被大火烧毁。大火没有烧掉泥板，反而把它们烧成了陶，让三千多年后的考古学家能读到迈锡尼希腊人的仓库账目。线形 B 不是文学作品，它是羊、麦、酒、油、布和人的清单。破译它，等于打开一个青铜时代宫殿的后勤办公室。</description>
       <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>古波斯楔形文字：帝国自己造的字</title>
+      <link>https://lexcn.com/stories/old-persian-cuneiform/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/old-persian-cuneiform/</guid>
+      <description>古波斯楔形文字是阿契美尼德帝国为波斯语设计的半字母系统，主要见于王室铭文。贝希斯敦的三语铭文让它成为最早被读通的楔形文字，也为巴比伦语和埃兰语的破译打开大门。</description>
+      <category>石头的密码</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>从 ASCII 到 emoji</title>
+      <link>https://lexcn.com/stories/unicode-and-emoji/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/unicode-and-emoji/</guid>
+      <description>计算机只认识 0 和 1。为了让文字进入机器，人类先发明了 ASCII，又为汉字发明了各种编码，最后用 Unicode 把世界上的字符放进同一张表。但“统一”从来不是技术问题，它也是一场关于谁的字算标准的谈判。</description>
+      <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>汉字怎么进了键盘</title>
@@ -160,6 +125,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/chinese-keyboard/</guid>
       <description>拉丁字母只有二十六个键，汉字却有成千上万个。19 世纪的工程师认为中文不适合机械打字，20 世纪的打字机用巨大的字盘解决了一部分问题，计算机则把汉字拆成编码、读音和候选词。今天你敲下几个字母，屏幕上跳出一个汉字，背后是一百年的技术妥协。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>点划之间：电报如何把字母变成电流</title>
@@ -167,13 +133,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/morse-code/</guid>
       <description>1844 年 5 月 24 日，华盛顿到巴尔的摩的电报线传出了第一句话：“What hath God wrought。”莫尔斯码不是二进制，也不是一种语言；它是一套用长短脉冲表示字母的协议。它让消息第一次脱离信使，以光速旅行，也催生了新的职业、新的骗局和新的国际规则。今天，莫尔斯码早已退出海事通信，却仍在业余无线电、无障碍技术和流行文化里活着。</description>
       <category>编码时代</category>
-    </item>
-    <item>
-      <title>天城文</title>
-      <link>https://lexcn.com/scripts/devanagari/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/devanagari/</guid>
-      <description>天城文是婆罗米系文字中最著名的一支，约在公元 7—8 世纪成形。它用顶部的横线把字母连成词，今天仍是印地语、梵语、马拉地语和尼泊尔语的主要文字。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ASCII：七个比特如何统一键盘</title>
@@ -181,6 +141,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ascii-standard/</guid>
       <description>1963 年，ASCII 把字母、数字、标点和控制字符排进 128 个码位。它让不同厂商的电传打字机、计算机和终端可以说同一种“数字语言”。但 ASCII 从设计之初就是为英语准备的：它能写 A—Z，却写不了汉字。Unicode 后来做的，就是把 ASCII 没留的位置补上。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>二维码：方块里的纠错</title>
@@ -188,6 +149,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/qr-code/</guid>
       <description>二维码不是“更复杂的条形码”，而是一套带纠错能力的二维编码。它把数据排进黑白方块，用定位图案帮助摄像头找到边界，用 Reed-Solomon 纠错码修补污损。它诞生于汽车零件仓库，后来变成支付、广告和身份验证的入口。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>AI 写字：生成不是书写</title>
@@ -195,6 +157,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ai-writing/</guid>
       <description>大语言模型能写文章、写诗、写代码，也能生成看起来像书法的字形。但它做的不是“书写”：它根据上下文预测下一个 token，把统计规律变成文本。它没有手，没有身体，也没有“想写什么”的意图。理解这一点，才能分清 AI 是工具、作者，还是两者都不是。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>从铅字到像素</title>
@@ -202,48 +165,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/lead-to-pixels/</guid>
       <description>19 世纪，铅字排版把每一个字母变成一块金属；20 世纪，照相排版把字模变成胶片；20 世纪后期，数字字体把字形变成曲线和像素。每一次转变，都让“字”离物质更远一步，也让排版更快、更便宜、更自由。</description>
       <category>编码时代</category>
-    </item>
-    <item>
-      <title>格鲁吉亚字母</title>
-      <link>https://lexcn.com/scripts/georgian/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/georgian/</guid>
-      <description>格鲁吉亚字母有阿索姆塔夫鲁利体、努斯胡里和姆赫德鲁里三种书体，5 世纪已有铭文。它没有明确的单一来源，是高加索地区独特的字母传统。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>科普特字母</title>
-      <link>https://lexcn.com/scripts/coptic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/coptic/</guid>
-      <description>科普特字母借自希腊字母，又加了几个从世俗体来的符号，用来写埃及语的最后阶段。它第一次把埃及语的元音完整写出来，也因此成为商博良破译圣书字的重要工具。今天它仍在科普特教会的礼仪中使用。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>婆罗米</title>
-      <link>https://lexcn.com/scripts/brahmi-script/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/brahmi-script/</guid>
-      <description>婆罗米是公元前 3 世纪阿育王铭文使用的文字，也是天城文、泰米尔文、藏文、缅甸文等众多南亚、东南亚文字的祖先。它不是字母表，而是元音附标文字：辅音字母自带默认元音，改元音靠附加符号。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>希伯来字母</title>
-      <link>https://lexcn.com/scripts/hebrew/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/hebrew/</guid>
-      <description>希伯来字母有两套面孔：铁器时代的古希伯来字母，和从巴比伦归来后采用的方形字母。后者经过死海古卷、马所拉抄本和现代希伯来语，一直用到今天。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>希腊字母</title>
-      <link>https://lexcn.com/scripts/greek-alphabet/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/greek-alphabet/</guid>
-      <description>希腊人借了腓尼基的二十二个辅音符号，又把其中几个改成元音。这是文字史上最关键的一次改造。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>谚文</title>
-      <link>https://lexcn.com/scripts/hangul-script/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/hangul-script/</guid>
-      <description>谚文（韩文/朝鲜文）是 1443—1446 年由朝鲜世宗大王主持创制的文字。辅音字母模仿唇、舌、喉的形状，元音字母由天、地、人的符号组合。它把字母拼成音节块，既保留语音信息，又形成方正的版面。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>纸：文字变轻的一千年</title>
@@ -251,6 +173,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/paper-road/</guid>
       <description>在纸之前，中国人把字写在甲骨、青铜、竹简、缣帛上。竹简太重，缣帛太贵，甲骨和青铜根本不能日常书写。纸的出现，让文字第一次变得又轻又便宜。它从汉代宫廷的“改进”开始，经过敦煌、撒马尔罕、巴格达、费斯、意大利，最终成为全世界最常见的书写材料。纸的历史，不只是技术史，也是知识传播的成本史。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>中文电码：四个数字，一个汉字</title>
@@ -258,6 +181,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/chinese-telegraph/</guid>
       <description>1870 年代，电报线修到上海。拉丁字母可以一个字母一个信号发出去，汉字不行。电报局于是发明了一套“四位数码”：每个汉字对应一个四位数字，发报员查码本、按数字键，收报员再查回汉字。这套看起来笨拙的系统，让中文第一次能以光速传输，也埋下了“汉字必须被编码”的思维。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>码位战争：Unicode 如何收编十万汉字</title>
@@ -265,6 +189,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/unicode-han/</guid>
       <description>Unicode 想把世界上所有文字放进一套编码。汉字是最难的部分：同一个字，中国大陆、台湾、香港、日本、韩国写法不同；同一个码位，应该放哪一个字形？统一、分设、异体字、兼容字，每一个决定都牵动排版、搜索、法律和身份。Unicode 的汉字区块，是一场持续三十年的谈判。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>emoji 有没有语法</title>
@@ -272,6 +197,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/emoji-grammar/</guid>
       <description>emoji 从日本手机的 176 个小图标，变成 Unicode 里三千多个标准字符。它们可以表达情绪、动作、物体、天气，甚至组成句子。但 emoji 没有固定语法，没有词形变化，也没有统一的读法。它是文字吗？还是“带图像的标点”？这场争论，关系到我们如何定义“文字”。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>六个点：盲文如何把字母变成触觉</title>
@@ -279,6 +205,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/braille-dots/</guid>
       <description>路易·布莱叶三岁失明，在巴黎盲人学校读书。他遇到一套为夜间战地通信设计的十二点凸字，觉得太复杂，于是把它简化成六个点。六个点可以组合出 63 种图案，足够表示字母、标点、数字、音乐。盲文不是“给盲人的简化字母”，它是一套完整的触觉文字。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>中文打字机：一万个字如何塞进一台机器</title>
@@ -286,6 +213,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/typewriter-chinese/</guid>
       <description>拉丁字母打字机只有几十个键，中文有上万个字。中文打字机因此走上两条路：一条是“字盘+检字杆”，打字员在几千个字模里找字；一条是“拆字编码”，用偏旁、笔画、四角号码输入。林语堂 1947 年的“明快打字机”想用 72 个键打 8,000 个字，技术惊艳，商业失败。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>黑白方格：二维码如何把信息藏进图案</title>
@@ -293,6 +221,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/barcode-qr/</guid>
       <description>1994 年，日本电装公司的原昌宏发明二维码，最初是为了追踪汽车零件。它用黑白模块、定位图案、里德—所罗门纠错，把数字、文字、网址编码成一张方图。今天，二维码用于支付、门票、广告、墓碑。它看起来简单，背后是一套精密的纠错数学。</description>
       <category>编码时代</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>乌鲁克的泥筹</title>
@@ -300,6 +229,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/uruk-tokens/</guid>
       <description>公元前 3300 年前后，乌鲁克神庙的仓库里，记账人把筹码压进湿泥。人类最早的文字，先学会的是数羊，不是写诗。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>尼罗河边的标签</title>
@@ -307,6 +237,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/nile-signs/</guid>
       <description>在埃及南部的阿比多斯，考古学家从一座前王朝墓葬里挖出几百枚小标签。骨片、象牙片上刻着鸟、鱼、树和坐着的人。它们不是诗，也不是咒语，而是给陪葬品挂的“名字”。埃及文字的第一份工作，是让一只罐子不至于被认错。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>一个铁匠造了八十六个音节</title>
@@ -314,6 +245,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/cherokee-syllabary/</guid>
       <description>19 世纪初，切罗基人塞阔雅不会读英文，却为切罗基语设计了一套音节文字。符号的形状借自拉丁字母，读音却被重新分配。1821 年，这套文字在切罗基议会公开演示；几年后，成千上万的切罗基人学会了读写。它不是古代帝国的遗产，而是一个社区自己造出来的文字。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>基普：绳结怎样变成账本</title>
@@ -321,6 +253,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/khipu/</guid>
       <description>印加帝国横跨安第斯山脉，修了数万公里道路，却没有一套像汉字或楔形文字那样的书写系统。他们用绳子打结：主绳上垂下许多副绳，绳结的位置、形状、方向、颜色记录数字和类别。基普不是“原始文字”，它是一套成熟的行政媒介。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>伊尚戈骨：刻痕是不是算术</title>
@@ -328,6 +261,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ishango/</guid>
       <description>伊尚戈骨出土于刚果民主共和国，年代约两万年。骨上刻着一组组刻痕，有的成对、有的成组。有人说它是月历，有人说它是素数表，也有人说它只是记数。它不一定算“文字”，但它证明：在文字出现之前很久，人已经在用符号组织数量。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>贝壳珠带：条约不是写在纸上的</title>
@@ -335,6 +269,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/wampum/</guid>
       <description>在欧洲人到来之前，北美东北部的原住民已经用贝壳珠带（wampum）记录条约、谱系、哀悼和仪式。珠子的颜色、排列和图案承载意义，但它不是按语音拼写的文字。它更像一种“记忆装置”：读带的人要配合口述传统，才能把图案变成话语。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>木口筹码：把账劈成两半</title>
@@ -342,6 +277,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/tally-sticks/</guid>
       <description>在中世纪的英格兰，财政署用木条记账：在木条上刻出金额，然后把木条劈成两半，一半给付款人，一半留在国库。两半的刻口必须对得上，账才算数。它是最早的“防篡改收据”之一，也是文字之外的一种记账技术。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>岩画：最早的表意，还是最早的噪音</title>
@@ -349,6 +285,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/rock-art/</guid>
       <description>旧石器时代的洞穴壁画、印度比莫贝特卡的岩画、非洲南部的岩刻，常被称为“最早的文字”。但画一头牛和写“牛”不是一回事：图画可以表意，却不必然记录语言。岩画让我们看到人类用图像组织世界的冲动，也让我们警惕把“看不懂”当成“文字”。</description>
       <category>第一个符号</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>甲骨上的中国</title>
@@ -356,6 +293,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/oracle-to-hanzi/</guid>
       <description>商王把问题刻在龟甲上，烧出裂纹，再让史官把答案写在一旁。甲骨文不是博物馆里的图案，它是一套已经成熟的文字系统。汉字从这里出发，经过金文、小篆、隶书、楷书，一直没有换过跑道。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>一个“马”字的两千年</title>
@@ -363,6 +301,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/horse-two-thousand-years/</guid>
       <description>甲骨文里的“马”，有眼睛、鬃毛、四条腿和一条尾巴。今天简体字里的“马”，只剩三笔。它没有变“抽象”，而是一次次被写快、写顺、写进新的材料。一个字的形体史，就是一部书写工具和书写速度的历史。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>隶变：毛笔把字写快了</title>
@@ -370,6 +309,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/li-bian/</guid>
       <description>秦始皇统一文字，规定的是小篆；但在云梦睡虎地的县衙里，书吏已经用更快的隶书抄写法律。隶变不是一次颁布，而是无数根竹简上的手速竞赛。它把汉字的曲线拉直，把图画变成笔画，也让写字从少数人的手艺变成帝国的日常。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>青铜器上的家族</title>
@@ -377,6 +317,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/bronze-clans/</guid>
       <description>甲骨文是刻给神看的，金文是铸给祖先和后人看的。商代的青铜器上往往只有几个字，到了西周，一篇铭文可以长到五百字。铸造让线条变粗、章法变稳，也让文字从占卜记录变成了家族的政治声明。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>书同文到底统一了什么</title>
@@ -384,6 +325,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/script-unification/</guid>
       <description>公元前 221 年，秦统一六国，随后推行小篆、废黜六国文字。但“书同文”并不是让所有人说同一种话，也不是把每一个字都重新造一遍。它统一的是官方文书的正体写法，而基层吏员仍在用更快的隶书抄写。标准与效率，从第一天起就互相拉扯。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>竹简上的书写姿势</title>
@@ -391,6 +333,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/bamboo-posture/</guid>
       <description>竹简很窄，毛笔很软，墨水会洇。书写者只能跪坐或盘坐，左手持简，右手执笔，把字一行行竖着排下去。今天我们在博物馆里看到的“简”，其实是经过整理、编联和脱水保护的考古对象；它原本是一卷可以卷起来的笨重文件。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>印刷术：字从手写变成模块</title>
@@ -398,6 +341,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/woodblock-print/</guid>
       <description>雕版印刷不是把字写得更好，而是把字变成可以反复按压的凸面。一块版刻一次，可以印几百上千张；同一个字不必每次重写。它让文字从“手写的孤本”变成“批量复制的商品”，也让汉字第一次面对“标准字模”的问题。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>简化字：1956 年那次手术</title>
@@ -405,6 +349,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/simplified-1956/</guid>
       <description>1956 年，国务院公布《汉字简化方案》。简化字不是凭空造出来的新文字，很多字形来自草书、俗字、古字和长期流行的简写。它降低了初学者的记忆负担，也带来了同音替代、一字多义、古籍阅读等新问题。支持与反对，都要先看清它到底改了什么。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>喃字：越南的一次失败</title>
@@ -412,6 +357,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/nom-vietnam/</guid>
       <description>越南长期使用汉字作为官方文字，但越南语和汉语不是同一种语言。于是有人用汉字和汉字部件，造出一套记录越南语的“喃字”。它写得出越南语，却始终没有取代汉字；到 20 世纪，拉丁化的国语字成为主流。喃字不是“没写完的字”，它是一场持续几百年的文字实验。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>仿汉字的三次尝试</title>
@@ -419,6 +365,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/tangut-khitan-jurchen/</guid>
       <description>10 到 12 世纪，中国北方和西北的几个政权，先后参照汉字造出自己的文字：西夏文、契丹文、女真文。它们都想用一套“自己的字”来标记政权身份，也都面临同一个难题：造字容易，让足够多的人学会、让文书流转起来，很难。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>拼音：字母表进入中国的一百年</title>
@@ -426,6 +373,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/pinyin-century/</guid>
       <description>从利玛窦的罗马字，到威妥玛拼音，再到 1958 年的《汉语拼音方案》，拉丁字母一次次进入中文的发音教学。拼音没有取代汉字，却成为普通话、扫盲、字典、输入法和国际标准的一部分。它解决的是“怎么读”，不是“怎么写”。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>楷书：字怎么站直</title>
@@ -433,6 +381,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/regular-script/</guid>
       <description>楷书不是某个人发明的，它是隶书在几百年书写、刻石、考试和印刷中逐渐“站直”的结果。它把汉字的笔画固定下来，成为今天教科书、字库和书法共同承认的正体。理解楷书，就理解了汉字为什么长成现在这样。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>刀笔之间：甲骨上的字是怎么写出来的</title>
@@ -440,6 +389,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/oracle-scribbles/</guid>
       <description>甲骨文看起来像“用刀刻在骨头上的字”。但放大看，很多字有毛笔的痕迹：起笔、收笔、转折、墨色。商代书吏可能先用毛笔写在甲骨上，再用刀刻；也可能直接刻，再填墨。甲骨文不是“刀笔”的产物，是“毛笔+青铜刀”的合作。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>YH127：一坑甲骨，如何把商朝从传说里挖出来</title>
@@ -447,6 +397,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/yh127-pit/</guid>
       <description>1936 年 6 月 12 日，安阳小屯的第十三次殷墟发掘，在一个编号 YH127 的灰坑里出土了一万七千多片甲骨。它们大多数没有字，却把商王武丁时期的占卜流程、书吏分工和档案管理摊在了一个平面上。这批甲骨后来随中央研究院辗转南京、昆明、台湾，又在上世纪被一片片缀合、扫描、上网。一个坑，改变了中国有文字可考的历史的长度。</description>
       <category>汉字三千年</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>二十二个符号</title>
@@ -454,6 +405,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/twenty-two-signs/</guid>
       <description>腓尼基人没有发明“字母”这个概念，他们只是把一套更古老的西奈符号压缩成二十二个辅音。每个符号只代表一个声音，写起来快，学起来便宜。就是这套看起来简陋的系统，后来长出了希腊文、拉丁文、阿拉伯文和今天几乎所有的欧洲文字。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>希腊人给字母加上元音</title>
@@ -461,6 +413,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/greek-vowels/</guid>
       <description>腓尼基字母只有辅音。希腊人借来这套字母，发现自己的语言里元音太多，不写元音就读不出来。于是他们把几个用不上的辅音字母，改成了 a、e、i、o、u。这个看似小小的改动，让字母表第一次能完整记录一个词的发音。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>西里尔字母不是西里尔造的</title>
@@ -468,6 +421,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/cyrillic-brothers/</guid>
       <description>863 年，拜占庭的君士坦丁和梅福季兄弟被派往摩拉维亚，为斯拉夫人翻译《圣经》。他们先造了一套形状古怪的格拉哥里字母；西里尔字母则是在西里尔死后，由保加利亚的弟子们以希腊字母为基础整理出来的。名字留下来了，发明者却常常被认错。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>卢恩字母：十六个记号</title>
@@ -475,6 +429,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/runes/</guid>
       <description>卢恩字母大约在公元 2 世纪出现在日耳曼语世界。最早的“上古弗萨克”有二十四个记号，到了维京时代，北欧人却把它压缩成十六个。记号变少了，歧义变多了，但卢恩铭文仍然刻满了墓碑、法条、货物标签和日常涂鸦。它后来被浪漫化、神秘化，也被现代政治挪用；真实的卢恩字母，比神话更朴素，也更有趣。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>婆罗米：一个字母，带出一整个家族</title>
@@ -482,6 +437,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/brahmi/</guid>
       <description>婆罗米（Brahmi）是南亚最重要的古代文字之一，最早见于公元前 3 世纪的阿育王铭文。它不是字母，而是“元音附标文字”：每个辅音字母自带一个默认元音，要改元音就加符号。婆罗米后来分化为天城文、泰米尔文、藏文、缅甸文等一整个文字家族。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>阿拉伯字母：从石头到书法</title>
@@ -489,6 +445,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/arabic-alphabet/</guid>
       <description>阿拉伯字母不是阿拉伯语一开始就有的。它从纳巴泰/阿拉米字母演变而来，在 4—6 世纪逐渐成形。伊斯兰教兴起后，它随《古兰经》和帝国行政扩散，成为一种跨语言、跨大陆的书写系统。它的连写、点号、元音符号和书法传统，塑造了阿拉伯语乃至波斯语、乌尔都语的视觉文化。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>训民正音：国王为普通人造的字</title>
@@ -496,6 +453,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/hangul/</guid>
       <description>15 世纪，朝鲜世宗大王主持创制“训民正音”（今称韩文/朝鲜文）。它是一套按发音器官形状设计的字母：辅音模仿唇、舌、喉的形状，元音模仿天、地、人的哲学。它让不懂汉字的人也能读写朝鲜语，但在此后几百年里，它一直与汉字并行，直到现代才成为官方文字。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>蒙古文：竖着走的字母</title>
@@ -503,6 +461,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/mongolian-script/</guid>
       <description>传统蒙古文不是蒙古人从零造的，它借自回鹘字母，再按蒙古语调整。它竖写、连写，字母在词首、词中、词尾形状不同。成吉思汗用它发布命令，藏传佛教用它翻译经典；20 世纪，蒙古国改用西里尔字母，传统蒙古文退居其次。1990 年代以后，传统蒙古文正在回归。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>马、轮子与“母亲”</title>
@@ -510,6 +469,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/indo-european-homeland/</guid>
       <description>1786 年，威廉·琼斯在加尔各答发现梵语、希腊语和拉丁语之间有系统对应。此后两百年，语言学家用同源词和语法找回一个没有留下名字的祖先社会；考古学家和遗传学家又为“它在哪里”争论不休。马、轮子和乳制品词，是这场争论里最硬也最容易被滥用的证据。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>从台湾出发的独木舟</title>
@@ -517,6 +477,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/austronesian-expansion/</guid>
       <description>南岛语系有一千多种语言，从台湾、菲律宾、印尼、马达加斯加一直排到夏威夷和复活节岛。它的起点很可能在台湾，扩散靠的是独木舟、芋头、猪、鱼钩和一套能跨海生活的手艺。复活节岛的朗格朗格木板、菲律宾的贝贝因文字，是这条海上网络留下的两种完全不同的书写实验。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>同一个突厥，换了五次字母</title>
@@ -524,6 +485,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/turkic-script-chess/</guid>
       <description>突厥语从蒙古高原一路走到安纳托利亚，语言没有断，字母却换了又换。鄂尔浑碑铭用卢恩式符号，回鹘人改用粟特式竖写，伊斯兰化后转向阿拉伯字母，土耳其 1928 年改用拉丁字母，苏联境内的突厥语族又被迫改西里尔。每一次换字，都是一次政治选择。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>赫梯泥板上的印欧语</title>
@@ -531,6 +493,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/hittite-luwian/</guid>
       <description>1906 年，德国考古队在土耳其博阿兹柯伊挖出上万块楔形文字泥板。这些泥板写的是赫梯语，一种此前没人认识的印欧语。1915 年，捷克学者赫罗兹尼从一句“现在你们吃面包、喝水”里认出熟悉的词根，宣布赫梯语属于印欧语系。赫梯人还用卢维象形文字写另一套语言；两种文字、两种语言，撑起了安纳托利亚最早的帝国档案。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>吐蕃的字母，为佛经而来</title>
@@ -538,6 +501,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/tibetan-imperial-script/</guid>
       <description>7 世纪，吐蕃赞普松赞干布统一高原，向印度和中原同时取经。传说他派吞弥·桑布扎去印度学字，回来造出藏文。藏文借了印度字母的骨架，却按藏语的习惯重新排列：三十个辅音、四个元音符号，基字加前加字、后加字、下加字，拼成一个音节。它先为翻译佛经而生，后来成了帝国的行政文字。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>一层印度，一层阿拉伯，一层拉丁</title>
@@ -545,6 +509,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/southeast-asia-script-layers/</guid>
       <description>东南亚没有一种统一的“本地文字”。印度字母随贸易和佛教传入，变成爪哇、巴厘、高棉、泰、缅、老挝的文字；伊斯兰教带来阿拉伯字母，形成爪夷文；西班牙、葡萄牙、荷兰、英国又带来拉丁字母。越南则走另一条路：先用汉字，再造喃字，最后被拉丁化的国语字取代。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>用阿拉伯字母写非洲话</title>
@@ -552,6 +517,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ajami-west-africa/</guid>
       <description>阿贾米（Ajami）不是一种文字，而是用阿拉伯字母拼写非洲语言的一大类书写实践。豪萨语、富拉语、沃洛夫语、曼丁卡语、卡努里语、斯瓦希里语都曾用阿贾米文写诗、写信、记法律、编药方。廷巴克图、索科托和东非海岸留下了大量阿贾米手稿；殖民教育把它们挤到边缘，独立后的国家又多用拉丁字母。字母换了，记忆也换了一套入口。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>闪米特世界：从阿卡德语到阿拉伯语</title>
@@ -559,6 +525,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/semitic-world/</guid>
       <description>阿卡德语、阿拉米语、希伯来语、阿拉伯语都属于闪米特语族，却先后使用楔形文字、阿拉米字母、希伯来字母和阿拉伯字母。把“闪米特”当成一个民族或一种文字，会看漏最重要的证据：语言可以换字，字母也可以换语言。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>两河：苏美尔语之死与阿拉米语崛起</title>
@@ -566,6 +533,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/mesopotamia-aramaic-shift/</guid>
       <description>苏美尔语在公元前 2 千纪退出口语，阿卡德语接手；公元前 1 千纪，阿拉米语又取代阿卡德语成为行政通用语。楔形文字没有立刻消失，但它服务的语言和社会已经变了。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>线形 A/B：米诺斯与迈锡尼</title>
@@ -573,6 +541,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/linear-a-b-shift/</guid>
       <description>线形 A 是米诺斯克里特岛的账本文字，至今没有完全读通；线形 B 是迈锡尼希腊人借来改造的音节文字，1952 年被文特里斯破译。两种文字长得像，语言却不同。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>伊特鲁里亚：被拉丁吞掉的字母</title>
@@ -580,6 +549,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/etruscan-latin-shift/</guid>
       <description>伊特鲁里亚人用希腊字母写自己的语言，曾经控制意大利中部；罗马人从他们那里借来字母，却最终用拉丁语取代了伊特鲁里亚语。文字留下了，语言死了。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>哥特与斯拉夫：乌尔菲拉与西里尔</title>
@@ -587,6 +557,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/gothic-slavic-shift/</guid>
       <description>4 世纪，乌尔菲拉为哥特语造字母、译圣经；9 世纪，西里尔和美多迪乌斯为斯拉夫语造格拉哥里字母，后来发展出西里尔字母。两次造字，都是为了让基督教进入没有文字的语言。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>欧甘：石头边缘的短线</title>
@@ -594,6 +565,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ogham-story/</guid>
       <description>欧甘文用刻在石头边缘的短线表示字母，流行于公元 4—7 世纪的爱尔兰和英国西部。它记录了原始爱尔兰语的人名和族属，是凯尔特世界最早的本土文字之一。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>印度河：四百个符号，为什么一句也读不出</title>
@@ -601,6 +573,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/indus-politics/</guid>
       <description>印度河文明留下了四千多枚印章和几百个符号，却没有留下长篇文本。它到底是文字、记号，还是别的东西？这场争论不只是语言学问题，也关系到谁有资格解释南亚的过去。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>婆罗米：阿育王到佛教世界</title>
@@ -608,6 +581,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/brahmi-asoka/</guid>
       <description>婆罗米字母在公元前 3 世纪被阿育王用于石柱和摩崖敕令，后来发展出天城文、泰米尔文、泰文、藏文等一大批文字。它的起源仍有争议，但它的传播网络很清楚：帝国、佛教和商路。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>东南亚大陆：印度字母如何本地化</title>
@@ -615,6 +589,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/southeast-asia-mainland/</guid>
       <description>东南亚大陆的高棉文、泰文、缅文、老挝文都从婆罗米系文字发展而来，却各自适应本族语言和佛教传统。印度字母不是照搬，而是一层层本地化。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>菲律宾：贝贝因与拉丁字母</title>
@@ -622,6 +597,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/philippines-baybayin/</guid>
       <description>菲律宾在西班牙到来前使用贝贝因等本地音节文字，写在竹简和棕榈叶上。西班牙殖民者改用拉丁字母，贝贝因逐渐退出日常，20 世纪以后又出现复兴运动。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>玛雅：城邦、焚书与复兴</title>
@@ -629,6 +605,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/maya-revival/</guid>
       <description>玛雅文字是美洲少数完整发展出表意和表音的文字系统。西班牙殖民者烧毁了大量抄本，19—20 世纪学者逐步破译石碑和抄本；今天玛雅语社群正在推动文字复兴。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>阿兹特克：图画文字与殖民</title>
@@ -636,6 +613,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/aztec-colonial/</guid>
       <description>阿兹特克用图画文字记录贡赋、历史和宗教，西班牙征服后大量抄本被烧。殖民时期的《门多萨抄本》用纳瓦特尔语和西班牙语解释图画，成了研究阿兹特克帝国最重要的文献之一。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>基普国家：绳子如何管理印加</title>
@@ -643,6 +621,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/khipu-state/</guid>
       <description>印加帝国没有发展出文字，却用打结的绳子（基普）记录人口、贡赋、土地和劳役。基普不是简单的备忘录，它有一套十进制编码和层级结构，是安第斯国家治理的核心工具。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>克里音节文字：传教士的礼物，还是原住民的武器</title>
@@ -650,6 +629,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/cree-syllabics/</guid>
       <description>19 世纪 40 年代，卫理公会传教士詹姆斯·埃文斯为奥吉布瓦语和克里语设计音节文字。它比拉丁字母更容易学，迅速在加拿大北方传播，今天仍是克里语、因纽特语等语言的日常文字。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>西非自主文字：瓦伊、巴蒙、恩科</title>
@@ -657,6 +637,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/west-africa-scripts/</guid>
       <description>19—20 世纪，西非出现了瓦伊文、巴蒙文、恩科文等自主文字。它们有的由个人发明，有的由国王推动，有的在流亡中诞生；共同点是：用本地语言造字，抵抗殖民语言的优势。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Unicode 少数文字：码位、键盘与复兴</title>
@@ -664,6 +645,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/unicode-minority/</guid>
       <description>Unicode 把世界上大多数文字收进同一套编码，但“有码位”不等于“能好用”。切罗基文、蒙古文、克里文、西非文字都经历了字体、键盘、输入法和教育资源的长期斗争。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>蒙古换字：回鹘式、八思巴、托忒、西里尔</title>
@@ -671,6 +653,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/mongolian-script-chess/</guid>
       <description>蒙古语从回鹘式蒙古文开始，元朝试过八思巴文，卫拉特人发明托忒文，蒙古国在苏联时期改用西里尔字母，1990 年代又恢复传统蒙古文。每一次换字，都和帝国、宗教或民族国家有关。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>满文：借蒙古字母造自己的字</title>
@@ -678,6 +661,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/manchu-script/</guid>
       <description>1599 年，努尔哈赤命人借用蒙古字母拼写满语，创造老满文；1632 年，达海加圈加点，形成新满文。清朝把它定为“国书”，留下浩繁档案，但今天能读满文的人已经很少。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>日本：言文一致与三种文字</title>
@@ -685,6 +669,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/japan-script-modern/</guid>
       <description>日本从汉字借来文字，又发明假名，近代讨论过废除汉字、改用罗马字，最终保留汉字—假名混写。1900 年的假名改革、战后国语政策 and 电脑输入法，一起塑造了今天的日文。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>朝鲜：从吏读到谚文</title>
@@ -692,6 +677,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/korea-script-modern/</guid>
       <description>朝鲜王朝长期用汉字和吏读记录行政，1443 年世宗创制训民正音，却直到近代才成为官方文字。谚文的兴衰，是文字能力与士大夫权力的一次长期拉扯。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>越南：喃字到国语字</title>
@@ -699,6 +685,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/vietnam-script-modern/</guid>
       <description>越南长期使用汉字，又发明喃字记录越南语；17 世纪传教士用拉丁字母拼写越南语，形成国语字；法国殖民和 1945 年独立后，国语字成为官方文字。三层文字，叠在同一门语言上。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>埃及：圣书字到科普特</title>
@@ -706,6 +693,135 @@
       <guid isPermaLink="true">https://lexcn.com/stories/egypt-coptic-shift/</guid>
       <description>古埃及用圣书字、僧侣体和世俗体写了三千年，罗马帝国时期却逐渐改用科普特字母。科普特字母借希腊字母，加几个埃及本土符号，把埃及语带进基督教时代；阿拉伯语到来后，它又退成礼仪文字。</description>
       <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>亚美尼亚字母：为翻译圣经而生</title>
+      <link>https://lexcn.com/stories/armenian-alphabet/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/armenian-alphabet/</guid>
+      <description>公元 405 年，僧人梅斯罗普·马什托茨为亚美尼亚语设计了一套三十六字母。它随着圣经翻译、礼仪和教育延续了一千六百年，也经历了印刷、苏维埃文字改革和侨民网络。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>格鲁吉亚文字：三种字体，一套语言</title>
+      <link>https://lexcn.com/stories/georgian-scripts/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/georgian-scripts/</guid>
+      <description>格鲁吉亚语使用三种历史字体：阿斯omtavruli、努斯胡里和姆赫德鲁里。它们不是三种语言，而是同一套字母在不同时代的形态；这套文字与格鲁吉亚的基督教化、文学和印刷一起延续到今天。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>佉卢文：从阿育王石柱到尼雅文书</title>
+      <link>https://lexcn.com/stories/kharosthi-gandhara/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/kharosthi-gandhara/</guid>
+      <description>佉卢文曾在犍陀罗、印度河上游和塔里木盆地使用。它从阿拉米字母演化而来，向右往左写，常见于阿育王石柱、佛经和尼雅 administrative 文书；3 世纪以后逐渐消失。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>纳巴泰字母：沙漠商路上的阿拉伯祖先</title>
+      <link>https://lexcn.com/stories/nabataean-script/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/nabataean-script/</guid>
+      <description>纳巴泰文字出现在佩特拉和约旦南部，约公元前 4 世纪到公元 4 世纪。它从阿拉米字母演化而来，连写和字形简化后，被认为是阿拉伯字母的重要前身之一。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>叙利亚文字：从埃德萨到东方教会</title>
+      <link>https://lexcn.com/stories/syriac-script/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/syriac-script/</guid>
+      <description>叙利亚文字从阿拉米字母演化而来，在埃德萨、美索不达米亚和波斯使用。它随叙利亚基督教传播到中亚、印度和中国，留下《佩希塔》圣经、圣徒传和大量翻译文献。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>乌加里特字母：泥板上的三十个字母</title>
+      <link>https://lexcn.com/stories/ugaritic-alphabet/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/ugaritic-alphabet/</guid>
+      <description>乌加里特字母是公元前 14—前 12 世纪叙利亚海岸城市乌加里特使用的楔形字母，共约三十个符号。它把字母原则写进泥板，留下了《巴力史诗》等迦南神话的重要文本。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>天城文：从婆罗米到印度次大陆的书写网络</title>
+      <link>https://lexcn.com/stories/devanagari-nagari/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/devanagari-nagari/</guid>
+      <description>天城文从婆罗米系文字演化而来，约在公元 7—10 世纪成形。它用于梵语、印地语、马拉地语、尼泊尔语等语言，是今天南亚最重要的文字之一。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>伊特鲁里亚字母：拉丁字母的邻居</title>
+      <link>https://lexcn.com/stories/etruscan-alphabet-story/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/etruscan-alphabet-story/</guid>
+      <description>伊特鲁里亚字母从希腊字母演化而来，公元前 8 世纪起用于意大利中部。它记录了伊特鲁里亚语，也影响了拉丁字母；伊特鲁里亚文明被罗马吞并后，这套文字逐渐消失。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>希伯来字母：从古希伯来文到方形字</title>
+      <link>https://lexcn.com/stories/hebrew-square-script/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/hebrew-square-script/</guid>
+      <description>希伯来语先后使用过古希伯来字母和方形字母。方形字母从阿拉米字母演化而来，随《托拉》和犹太教传统保存下来；20 世纪，希伯来语口语复兴，这套字母又进入现代国家。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>高棉文字：吴哥的字母，东南亚的母体</title>
+      <link>https://lexcn.com/stories/khmer-script-story/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/khmer-script-story/</guid>
+      <description>高棉文字从南印度婆罗米系文字演化而来，约在 7 世纪出现。它随吴哥帝国传播到泰国、老挝和缅甸，成为东南亚多套文字的母体；今天仍用于高棉语和佛教经典。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>缅甸文字：蒲甘的圆圈字母</title>
+      <link>https://lexcn.com/stories/myanmar-script-story/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/myanmar-script-story/</guid>
+      <description>缅甸文字从孟文和婆罗米系演化而来，11 世纪蒲甘王朝时期成熟。它的圆形字形适合棕榈叶和贝叶经，今天用于缅甸语、佛经和官方文书。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>欧甘文字：石头边缘的二十个记号</title>
+      <link>https://lexcn.com/stories/ogham-stones/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/ogham-stones/</guid>
+      <description>欧甘文字是公元 4—6 世纪爱尔兰和英国西部的石碑文字，用刻在石头边缘的横线组合表示音。它记录了早期爱尔兰语，后来被拉丁字母取代，却在现代爱尔兰文化中复活。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>古突厥文：草原上的 runiform 字母</title>
+      <link>https://lexcn.com/stories/old-turkic-runes/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/old-turkic-runes/</guid>
+      <description>古突厥文是 8 世纪突厥汗国使用的字母系统，见于鄂尔浑碑铭。它外形像卢恩字母，但不是日耳曼卢恩；1893 年由丹麦学者汤姆森破译，留下了突厥帝国最早的长篇自述。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>泰米尔文字：从洞穴铭文到现代印刷</title>
+      <link>https://lexcn.com/stories/tamil-script-story/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/tamil-script-story/</guid>
+      <description>泰米尔文字从泰米尔-婆罗米演化而来，公元前 3 世纪已有洞穴铭文。它经历了瓦特卢图、帕拉瓦等阶段，今天用于泰米尔语、新加坡和斯里兰卡的泰米尔社群。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>藏文：从婆罗米到雪域经典</title>
+      <link>https://lexcn.com/stories/tibetan-script-story/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/tibetan-script-story/</guid>
+      <description>藏文在 7 世纪由吞弥·桑布扎参考印度文字创制，用于翻译佛经和记录王室事务。它随吐蕃帝国、藏传佛教和敦煌写本传播，今天仍是藏语和藏传佛教的核心文字。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>阿育王的两种文字</title>
+      <link>https://lexcn.com/stories/ashoka-kharosthi/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/ashoka-kharosthi/</guid>
+      <description>阿育王在公元前 3 世纪把诏书刻到印度各地的石柱和岩壁上。西北地区的版本使用佉卢文，其他地区使用婆罗米文；同一套帝国语言，因地方书写传统而分成两种面孔。</description>
+      <category>字母的旅行</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>一个“箭”字如何变成 /ti/</title>
@@ -713,6 +829,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/arrow-becomes-ti/</guid>
       <description>当苏美尔的抄写人懒得再画一支箭，只写下它的声音，文字就从“画东西”变成了“写语言”。这一步，后来长出了字母表。</description>
       <category>借形表音</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>假名：借来的声音</title>
@@ -720,6 +837,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/kana-borrowed-sounds/</guid>
       <description>日本最初没有自己的文字，于是借来汉字。可日语和汉语的语法差得太远，汉字不够用。于是有人开始拿汉字当音符，只取它的读音，不管它的意思。这些“借来的声音”被写草、写简，最后长成了平假名和片假名。</description>
       <category>借形表音</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>门多萨抄本：帝国的图画</title>
@@ -727,6 +845,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/codex-mendoza/</guid>
       <description>1541 年前后，墨西哥城的阿兹特克画师在一本欧洲纸上画下祖先的历史、被征服城镇的贡赋和普通人的一生。西班牙人加上了西班牙文注释，把这本书送到欧洲。它既不是纯粹的前西班牙古书，也不是西班牙人的报告，而是一份两种权力共同制作的档案。五百年后，它成了理解阿兹特克图画文字最重要的入口之一。</description>
       <category>借形表音</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>画不出“信”，就画一只燕子</title>
@@ -734,6 +853,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/rebus-principle/</guid>
       <description>很多文字最初都是图画：画太阳表示“日”，画水表示“水”。但抽象词画不出来，语法词更画不出来。于是人类想出一个办法：借一个同音或近音的画，来表示另一个词。这个办法叫“rebus”，它让文字从“看图画猜意思”变成“看符号读声音”。</description>
       <category>借形表音</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>玛雅音节：一个字，几种读法</title>
@@ -741,6 +861,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/maya-syllables/</guid>
       <description>玛雅文字不是纯图画，也不是纯字母。它用“意符”表示词，用“音节符号”拼读音，还经常把两者混在一起。同一个词，可以用一个意符写，也可以用几个音节符号拼，还可以加一个“语音补丁”提示读法。这种灵活性，让玛雅文字难破译，也让它在破译后显得格外精巧。</description>
       <category>借形表音</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>阿兹特克的画名</title>
@@ -748,6 +869,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/aztec-rebus/</guid>
       <description>阿兹特克（纳瓦特尔）文字以图画为主，但它并不是“看图说话”。地名、人名、贡赋，常常用“画谜”表示：先画一个容易画的物，再借它的音，拼出另一个词。西班牙人到来后，这种文字被用来记录贡赋、历史和法律，留下了《门多萨抄本》这样的巨著。</description>
       <category>借形表音</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>记账的人</title>
@@ -755,6 +877,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/scribe-who-counts/</guid>
       <description>在乌鲁克，文字最早不是为了写诗，而是为了记住谁交了多少麦子、谁该领多少口粮。书吏是一群站在仓库门口的人。他们不种地，不打仗，却决定谁的名字被写下来。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>尼普尔的泥板屋</title>
@@ -762,6 +885,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/edubba-tablet-house/</guid>
       <description>在尼普尔，考古学家挖出一间堆满泥板的屋子。学生们在这里抄词表、背法律、练合同，也挨打。书吏学校不是培养作家的地方，它培养的是能替神庙和宫廷记账、立法、通信的人。文字的权力，从课桌上开始。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>第一个留下名字的作者</title>
@@ -769,6 +893,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/enheduanna-first-name/</guid>
       <description>她是一个阿卡德公主，被父亲派到乌尔当女祭司。她写赞美诗，在诗里说“我”，把自己的名字刻进文本。她不是人类历史上第一个写字的人，却可能是最早一批让后世记住“谁写了这段话”的人。作者的身份，从她的名字开始变得具体。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>亚述巴尼拔的图书馆</title>
@@ -776,6 +901,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/ashurbanipal-library/</guid>
       <description>亚述国王亚述巴尼拔在尼尼微建了一座泥板图书馆，命令书吏从各地抄写、收集了数万块泥板。公元前 612 年，尼尼微被攻陷，大火烧毁了宫殿，却把泥板烧得更硬。十九世纪，考古学家把这些碎片运回伦敦，一个自学成才的雕刻师从中读出了《吉尔伽美什》的洪水故事。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>俄克喜林库斯的垃圾堆</title>
@@ -783,6 +909,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/oxyrhynchus/</guid>
       <description>1896 年冬天，两个英国人在下埃及的垃圾堆里挖出成堆的纸草。此后一百多年，考古学家从这座古代城市废弃的垃圾场里整理出约五十万块碎片：萨福的诗、最早的《多马福音》残片、税单、合同、私人信件。它们不是被珍藏下来的，而是被扔掉的；正因为被扔掉，才留到了今天。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>藏经洞：一间被封住的书库</title>
@@ -790,69 +917,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/dunhuang-library/</guid>
       <description>1900 年，敦煌莫高窟的道士王圆箓在清理积沙时，发现了一个被封住的小洞。洞里堆着数万件写本、绢画、法器，年代从 4 世纪到 11 世纪。这就是“藏经洞”。它不是一个简单的“图书馆”，而是一个在战乱、信仰和机缘中被封存、被分散、被重新拼合的知识仓库。</description>
       <category>记账的人</category>
-    </item>
-    <item>
-      <title>最后一位会写楔形文字的人</title>
-      <link>https://lexcn.com/stories/last-cuneiform-scribe/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/last-cuneiform-scribe/</guid>
-      <description>公元 75 年，巴比伦还有人用楔形文字抄写月亮的轨迹。此后，再没有一块可以断代的泥板。一种活了三千年的文字，是这样结束的。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>阿卡德语的最后一份账单</title>
-      <link>https://lexcn.com/stories/akkadian-last-word/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/akkadian-last-word/</guid>
-      <description>阿卡德语曾是古代近东的通用语，从波斯湾传到地中海。它用楔形文字写在泥板上，被国王、商人、祭司和天文学家使用。可是当阿拉米字母写在纸草和羊皮上时，楔形文字越来越像一门专门手艺。阿卡德语没有在一夜之间死去，它只是从日常账本里一点点消失。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>烧剩的四本书</title>
-      <link>https://lexcn.com/stories/maya-books/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/maya-books/</guid>
-      <description>1562 年 7 月，西班牙主教迭戈·德·兰达在尤卡坦的马尼广场下令烧毁玛雅人的书。火焰吞掉了成堆的树皮纸抄本，只有四部逃过劫难，散落在德累斯顿、马德里、巴黎和墨西哥城。五百年后，这四本书成了理解玛雅文字和天文学最珍贵的入口；而下令烧书的人，也留下了一份破译玛雅文字的关键记录。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>科普特语：埃及的最后一种本土语言</title>
-      <link>https://lexcn.com/stories/coptic-language/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/coptic-language/</guid>
-      <description>古埃及语用圣书字、僧侣体、世俗体写了几千年。公元 3 世纪以后，埃及人改用希腊字母加几个本土符号书写自己的语言，这就是科普特文。它让埃及语更容易学习，也让基督教文本大量流传。阿拉伯征服后，科普特语逐渐被阿拉伯语取代，今天只在教堂礼仪中保留。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>哥特语：一本圣经，救了一种语言</title>
-      <link>https://lexcn.com/stories/gothic/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/gothic/</guid>
-      <description>4 世纪，哥特主教乌尔菲拉（Wulfila）为翻译《圣经》，用希腊字母、拉丁字母和卢恩字母拼出一套哥特字母。哥特语因此有了自己的书写传统。哥特王国灭亡后，哥特语逐渐消失，但《银色圣经》等抄本保存了它，让现代学者还能重建这门语言。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>伊特鲁里亚语：罗马人学走了字母，却没学会话</title>
-      <link>https://lexcn.com/stories/etruscan/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/etruscan/</guid>
-      <description>伊特鲁里亚人生活在意大利中部，公元前 8—前 3 世纪达到鼎盛。他们从希腊人那里借来字母，留下了一万三千多条铭文。但大多数铭文很短：名字、头衔、祭品。伊特鲁里亚语是一种孤立语言，没有已知的亲属；罗马扩张后，它被拉丁语取代，只留下字母和几座墓。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>四本幸存的书：玛雅抄本如何躲过焚书</title>
-      <link>https://lexcn.com/stories/maya-survivors/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/maya-survivors/</guid>
-      <description>1562 年，西班牙主教兰达在玛尼城烧掉了大量玛雅抄本。今天，世界上只剩四本玛雅抄本：德累斯顿、马德里、巴黎、格罗利尔。它们用树皮纸做成，涂着白灰，画着神、历法和金星运行表。它们不是“超自然密码”，而是玛雅书吏的天文、占卜和仪式手册。四本书能留下来，靠的是偶然、收藏和一点运气。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>贝奥武夫：一场大火救了一首诗</title>
-      <link>https://lexcn.com/stories/beowulf-manuscript/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/beowulf-manuscript/</guid>
-      <description>《贝奥武夫》是古英语史诗，3,182 行，约 1000 年成书。它只存于一份抄本，1731 年伦敦 Cotton 图书馆大火，抄本边缘被烧焦、装订收缩，字母脱落。19 世纪学者用化学试剂处理，反而加速损坏。今天，它靠数字化影像和文本校勘“活着”。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>传统蒙古文</title>
-      <link>https://lexcn.com/scripts/mongolian-traditional/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/mongolian-traditional/</guid>
-      <description>传统蒙古文借自回鹘字母，1204 年前后被成吉思汗采用。它从上到下竖写，字母在词首、词中、词尾形状不同，词内连写。20 世纪，蒙古国改用西里尔字母；1990 年代以后，传统蒙古文正在恢复。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>象岛家书：一个犹太女人的婚姻合同</title>
@@ -860,6 +925,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/elephantine-letters/</guid>
       <description>埃及南部的象岛，公元前 5 世纪住着一支犹太驻军。他们替波斯帝国守边，也在岛上建了自己的神庙。他们的契约、婚姻、诉讼、宗教争执，用阿拉米文写在纸草上。1900 年代，这些文书被挖出来，让我们看到一个古代侨民社区如何用文字处理日常生活。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>敦煌藏经洞：谁把五万件写本封进了墙里</title>
@@ -867,55 +933,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/dunhuang-seal/</guid>
       <description>1900 年，道士王圆箓在莫高窟清理积沙，发现了一个被封住的洞窟。洞里堆着五万多件写本、绢画、法器，年代从 4 世纪到 11 世纪。谁封的、为什么封，至今没有定论。1907 年以后，斯坦因、伯希和等人把大批文书运往伦敦、巴黎，敦煌学从此成为一门世界性的学问，也成为一场持续的归还争论。</description>
       <category>记账的人</category>
-    </item>
-    <item>
-      <title>恩赫杜安娜</title>
-      <link>https://lexcn.com/people/enheduanna/</link>
-      <guid isPermaLink="true">https://lexcn.com/people/enheduanna/</guid>
-      <description>阿卡德王萨尔贡的女儿，乌尔月神南纳的女祭司。她用苏美尔语写赞美诗，留下了最早署名的文学作品。</description>
-      <category>人物</category>
-    </item>
-    <item>
-      <title>腓尼基</title>
-      <link>https://lexcn.com/atlas/mesopotamia/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/mesopotamia/</guid>
-      <description>黎凡特海岸的城邦联盟，没有大帝国，却把字母表带到了整个地中海。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>腓尼基字母</title>
-      <link>https://lexcn.com/scripts/phoenician/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/phoenician/</guid>
-      <description>从黎凡特海岸出发，被希腊人借走、被罗马人改造，最后变成今天大部分欧洲文字的祖先。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>高棉文</title>
-      <link>https://lexcn.com/scripts/khmer/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/khmer/</guid>
-      <description>高棉文从婆罗米系文字发展而来，7 世纪已有碑铭，吴哥时期达到高峰。泰文、老挝文和傣文都曾从高棉文借形。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>古埃及</title>
-      <link>https://lexcn.com/atlas/nile/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/nile/</guid>
-      <description>从早王朝到托勒密王朝，埃及留下了世界上最庞大的图画文字档案，也留下了破译它的钥匙。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>古波斯楔形文字</title>
-      <link>https://lexcn.com/scripts/old-persian/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/old-persian/</guid>
-      <description>古波斯楔形文字是阿契美尼德王朝为国王铭文发明的半音节文字，只有三十多个符号。贝希斯敦铭文让它成为第一种被现代学者读懂的楔形文字。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>古突厥文</title>
-      <link>https://lexcn.com/scripts/old-turkic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/old-turkic/</guid>
-      <description>古突厥文是 8 世纪突厥汗国使用的字母，因外形像北欧卢恩字母而被称为“突厥卢恩文”。它记录了阙特勤碑、毗伽可汗碑等最早的长篇突厥语文献。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>汉谟拉比法典：石碑上的法律，还是政治宣言</title>
@@ -923,27 +941,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/hammurabi-code/</guid>
       <description>1901 年，法国考古队在苏萨发现一块 2.25 米高的闪长岩石碑，上面刻着 282 条阿卡德语法律。它被称为“汉谟拉比法典”，但它不是现代意义上的“法典”：没有法条体系，没有判例，没有“公民”。它是一块政治纪念碑，用法律语言宣告国王的正义。</description>
       <category>记账的人</category>
-    </item>
-    <item>
-      <title>甲骨卜辞</title>
-      <link>https://lexcn.com/artifacts/oracle-bone-piece/</link>
-      <guid isPermaLink="true">https://lexcn.com/artifacts/oracle-bone-piece/</guid>
-      <description>商王占卜的档案。正面是问题与应验，背面是钻凿与灼痕。它是汉字最早的大宗手写材料。</description>
-      <category>实物</category>
-    </item>
-    <item>
-      <title>甲骨文</title>
-      <link>https://lexcn.com/scripts/oracle-bone/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/oracle-bone/</guid>
-      <description>商代晚期王室占卜留下的文字，是目前所见最早的成熟汉字材料。约十五万片，单字四千五百个左右。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>假名</title>
-      <link>https://lexcn.com/scripts/kana/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/kana/</guid>
-      <description>假名是日本在汉字基础上发明的音节文字。万叶假名用汉字表音，平安时代演变成平假名和片假名，今天与汉字混用。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>印刷作坊：一本书怎样被做出来</title>
@@ -951,6 +949,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/print-shop/</guid>
       <description>1450 年代，美因茨的古腾堡把活字、油墨、压印机、纸张组合成一套生产系统。印刷不是“一个发明”，是一条流水线：铸字、检字、排版、印刷、装订。它把书从“手抄数月的奢侈品”变成“数周可成的商品”。但古腾堡本人没有因此致富，他输掉官司，失去了作坊。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>亚历山大图书馆：一座被烧了几百年的图书馆</title>
@@ -958,6 +957,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/library-alexandria/</guid>
       <description>亚历山大图书馆不是“一次被烧毁”的。它从公元前 3 世纪开始积累纸草卷，成为地中海世界的知识中心；然后在战争、财政、宗教冲突、城市衰败中，一点点消失。凯撒的火、奥勒良的战争、塞拉皮斯神庙的拆除、阿拉伯征服的传说，每一段都被后人放大成“文明毁灭”的故事。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>西奈抄本：一本圣经如何被分成四份</title>
@@ -965,6 +965,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/codex-sinaiticus/</guid>
       <description>《西奈抄本》是 4 世纪的希腊文圣经，写在羊皮纸上，原本有一千多页。它被保存在西奈山圣凯瑟琳修道院，19 世纪被德国学者蒂申多夫发现，后来分藏伦敦、莱比锡、圣彼得堡和西奈。2009 年，四地的机构把抄本数字化，拼成一本“虚拟抄本”。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>凯尔斯书：一本福音书，为什么画满了花纹</title>
@@ -972,244 +973,7 @@
       <guid isPermaLink="true">https://lexcn.com/stories/book-of-kells/</guid>
       <description>《凯尔斯书》约 800 年成书，是拉丁文四福音书，现存 340 页。它的页面被几何纹、动物、人像、彩色首字母填满，几乎不留空白。它不是“阅读用的书”，是“展示用的圣物”：在祭坛上打开，让信徒看见“神圣的秩序”。</description>
       <category>记账的人</category>
-    </item>
-    <item>
-      <title>拉丁字母</title>
-      <link>https://lexcn.com/scripts/latin-alphabet/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/latin-alphabet/</guid>
-      <description>一套借来的字母，跟着帝国、教会、印刷机和计算机，变成今天使用最广的文字系统。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>卢恩字母</title>
-      <link>https://lexcn.com/scripts/runic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/runic/</guid>
-      <description>卢恩字母是日耳曼语族群在公元 2 世纪左右开始使用的一套书写系统。最早的上古弗萨克有二十四个记号，维京时代压缩为十六个。它主要刻在石头、木头、骨器和金属上，留下墓碑、所有权标记、法条和日常涂鸦。卢恩字母在中世纪被拉丁字母取代，近代又被浪漫化和政治化。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>罗塞塔石碑</title>
-      <link>https://lexcn.com/artifacts/rosetta-stone/</link>
-      <guid isPermaLink="true">https://lexcn.com/artifacts/rosetta-stone/</guid>
-      <description>公元前 196 年孟菲斯祭司团为托勒密五世立的诏书。1799 年发现，1822 年被商博良读出，成为破译圣书字的钥匙。</description>
-      <category>实物</category>
-    </item>
-    <item>
-      <title>玛雅</title>
-      <link>https://lexcn.com/atlas/americas/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/americas/</guid>
-      <description>玛雅不是一个统一帝国，而是上百个城邦共享一套文字、历法和宗教传统。蒂卡尔、帕伦克、科潘的国王把出生、即位、战争和婚姻刻在石碑上。19 世纪的人以为那是消失的文明，20 世纪的破译让石头上的名字重新变成了历史。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>玛雅文字</title>
-      <link>https://lexcn.com/scripts/maya-script/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/maya-script/</guid>
-      <description>玛雅文字由数百个字形符号组成，既有表意的词符，也有表音的音节符号。它们被刻在石碑、神庙、陶器和树皮纸上，记录王朝、战争、祭祀和历法。20 世纪后半叶，学者证明它不是纯图画，而是一套能完整记录语言的文字。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>迈克尔·文特里斯</title>
-      <link>https://lexcn.com/people/ventris/</link>
-      <guid isPermaLink="true">https://lexcn.com/people/ventris/</guid>
-      <description>迈克尔·文特里斯受过建筑学训练，却把业余时间都用在了线形 B 上。他用统计表、索引卡和希腊语假设，证明这套爱琴海泥板上的文字写的是希腊语的一种早期形式。1953 年，他与查德威克发表研究成果，希腊语的历史被向前推了约五百年。</description>
-      <category>人物</category>
-    </item>
-    <item>
-      <title>缅文</title>
-      <link>https://lexcn.com/scripts/myanmar/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/myanmar/</guid>
-      <description>缅文从孟文和婆罗米系文字发展而来，11 世纪蒲甘王朝时成为缅甸主体文字。它的圆形字形适合棕榈叶刻写，今天仍用于缅语和佛教经典。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>纳巴泰字母</title>
-      <link>https://lexcn.com/scripts/nabataean/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/nabataean/</guid>
-      <description>纳巴泰字母从阿拉米字母演化而来，写在佩特拉和黑格拉的岩壁上。它把阿拉米字母连写成更草率的形状，最终被阿拉伯字母继承。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>纳瓦特尔图画文字</title>
-      <link>https://lexcn.com/scripts/nahuatl-writing/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/nahuatl-writing/</guid>
-      <description>纳瓦特尔图画文字是墨西哥中部阿兹特克世界使用的书写系统。它用图像直接表意，用借音符号写地名和人名，用组合符号表示日期、方向和头衔。它不是完整的字母表，却能记录贡赋、王朝、历法和地图。1521 年之后，它在殖民统治下继续使用了一代人的时间，然后逐渐被拉丁字母取代。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>欧甘文</title>
-      <link>https://lexcn.com/scripts/ogham/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/ogham/</guid>
-      <description>欧甘文是公元 4—7 世纪爱尔兰和英国西部的纪念碑文字，用刻在石头边缘的短线表示字母。它记录了原始爱尔兰语，是凯尔特世界最早的本土文字之一。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>切罗基音节文字</title>
-      <link>https://lexcn.com/scripts/cherokee/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/cherokee/</guid>
-      <description>切罗基音节文字由塞阔雅在 1821 年前后创制，用八十六个符号记录切罗基语的音节。它看起来借用了拉丁字母的形状，读音却和拉丁字母无关：Ꭰ 读 a，Ꭱ 读 e。这是极少数由个人发明、又在短时间内被整个民族采用的文字系统。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>佉卢文</title>
-      <link>https://lexcn.com/scripts/kharosthi/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/kharosthi/</guid>
-      <description>佉卢文是从阿拉米字母改造而来的半音节文字，流行于犍陀罗和塔里木盆地南缘。它记录了阿育王敕令、犍陀罗语佛经和尼雅文书。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>商</title>
-      <link>https://lexcn.com/atlas/east-asia/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/east-asia/</guid>
-      <description>商代晚期的安阳殷墟，留下了十万片以上的甲骨。文字在这里服务于王权和祭祀，也留下了中国最早的成熟书面语。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>商博良</title>
-      <link>https://lexcn.com/people/champollion/</link>
-      <guid isPermaLink="true">https://lexcn.com/people/champollion/</guid>
-      <description>法国学者让-弗朗索瓦·商博良，通过罗塞塔石碑确认埃及圣书字有表音成分，1822 年完成破译的关键一步。</description>
-      <category>人物</category>
-    </item>
-    <item>
-      <title>死海古卷：沙漠洞穴里的两千年</title>
-      <link>https://lexcn.com/stories/dead-sea-scrolls/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/dead-sea-scrolls/</guid>
-      <description>1947 年，一个贝都因牧羊人在死海西北岸的库姆兰洞穴里，发现了装在手提罐里的羊皮纸卷。此后十年，考古学家在十一个洞穴中找到约 900 份抄本、数万块碎片。它们比《西奈抄本》早一千年，让我们看到圣经文本在“定本”之前的样子。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>苏美尔</title>
-      <link>https://lexcn.com/atlas/mesopotamia/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/mesopotamia/</guid>
-      <description>位于两河下游的城邦文明，发明了楔形文字，也发明了以神庙为中心的再分配经济。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>苏美尔语</title>
-      <link>https://lexcn.com/languages/sumerian/</link>
-      <guid isPermaLink="true">https://lexcn.com/languages/sumerian/</guid>
-      <description>一种没有已知亲属的语言，是楔形文字最早的书写对象。口语消失后，仍作为宗教和学术语言使用。</description>
-      <category>语言</category>
-    </item>
-    <item>
-      <title>粟特字母</title>
-      <link>https://lexcn.com/scripts/sogdian/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/sogdian/</guid>
-      <description>粟特字母从阿拉米字母演化而来，是粟特商人在丝路上使用的文字。它记录了佛教、摩尼教和基督教文献，也影响了回鹘文和蒙古文。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>泰米尔文</title>
-      <link>https://lexcn.com/scripts/tamil/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/tamil/</guid>
-      <description>泰米尔文从泰米尔—婆罗米发展而来，历经瓦特卢图阶段，形成今天南印度的圆形字形。它记录了两千多年的泰米尔文学、政治和商业。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>泰文</title>
-      <link>https://lexcn.com/scripts/thai/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/thai/</guid>
-      <description>泰文从婆罗米系文字发展而来，13 世纪在素可泰王国成形。它用循环的笔画和声调符号记录泰语，今天仍是泰国的主体文字。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>王懿荣</title>
-      <link>https://lexcn.com/people/wang-yirong/</link>
-      <guid isPermaLink="true">https://lexcn.com/people/wang-yirong/</guid>
-      <description>清末学者、官员。1899 年，他在中药龙骨上认出古文字，甲骨文从此进入学术视野。</description>
-      <category>人物</category>
-    </item>
-    <item>
-      <title>乌加里特字母</title>
-      <link>https://lexcn.com/scripts/ugaritic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/ugaritic/</guid>
-      <description>乌加里特字母只有约三十个符号，每个符号代表一个辅音。它借用了楔形文字的压印技术，却不像楔形文字那样表意，而是一套真正的字母。1929 年出土的乌加里特泥板，让迦南宗教和诗歌重新开口。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>乌鲁克泥板</title>
-      <link>https://lexcn.com/artifacts/uruk-tablet/</link>
-      <guid isPermaLink="true">https://lexcn.com/artifacts/uruk-tablet/</guid>
-      <description>乌鲁克 IV 期出土的行政泥板，记录大麦、羊和劳动力的进出。它比任何史诗都更早地展示了文字的工作方式。</description>
-      <category>实物</category>
-    </item>
-    <item>
-      <title>西里尔字母</title>
-      <link>https://lexcn.com/scripts/cyrillic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/cyrillic/</guid>
-      <description>西里尔字母大约在 9 世纪末的保加利亚成形，以希腊安色尔体为基础，又为斯拉夫语的特殊音补充了字母。它并不是西里尔本人发明的那套字母；西里尔造的是格拉哥里字母。西里尔字母后来随着东正教和俄罗斯帝国扩散，成为东欧、中亚和北亚许多语言的书写系统。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>线形 B</title>
-      <link>https://lexcn.com/scripts/linear-b/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/linear-b/</guid>
-      <description>线形 B 是青铜时代爱琴海地区的音节文字，主要刻在泥板上。1952 年，迈克尔·文特里斯证明它记录的是希腊语，把希腊语的历史往前推了数百年。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>线形 B 泥板</title>
-      <link>https://lexcn.com/artifacts/linear-b-tablet/</link>
-      <guid isPermaLink="true">https://lexcn.com/artifacts/linear-b-tablet/</guid>
-      <description>迈锡尼和皮洛斯出土的行政泥板，用线形 B 记录羊毛、大麦、轮子和祭品。1952 年被文特里斯读出后，它们成了最早的希腊语档案。</description>
-      <category>实物</category>
-    </item>
-    <item>
-      <title>楔形文字</title>
-      <link>https://lexcn.com/scripts/cuneiform/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/cuneiform/</guid>
-      <description>起源于乌鲁克，被十几种语言借用，最后停在一块天文泥板上。它是人类最早成熟的文字系统之一。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>叙利亚字母</title>
-      <link>https://lexcn.com/scripts/syriac/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/syriac/</guid>
-      <description>叙利亚字母从阿拉米字母演化而来，在埃德萨成为基督教叙利亚语的标准文字。它随着东方教会传到波斯、中亚、印度和中国，留下了景教碑与大量抄本。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>亚美尼亚字母</title>
-      <link>https://lexcn.com/scripts/armenian/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/armenian/</guid>
-      <description>亚美尼亚字母由梅斯罗普·马什托茨在 405 年创制，共三十六个字母。它随着亚美尼亚圣经翻译和侨民网络，延续了一千六百多年。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>一个词根，走了半个非洲</title>
-      <link>https://lexcn.com/stories/bantu-expansion/</link>
-      <guid isPermaLink="true">https://lexcn.com/stories/bantu-expansion/</guid>
-      <description>今天非洲中南部有五百多种班图语言，从喀麦隆边境一直排到南非。它们共享一套名词类别前缀，也共享“人”这个词根 *-ntʊ。语言比较、陶器和作物遗存拼出一条持续两千多年的扩散路径；但“班图扩张”不是一支军队的征服，而是农人、铁匠、渔民和小型社群在森林、河谷与湖岸之间慢慢挪动。</description>
-      <category>消失与残留</category>
-    </item>
-    <item>
-      <title>伊特鲁里亚字母</title>
-      <link>https://lexcn.com/scripts/etruscan-alphabet/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/etruscan-alphabet/</guid>
-      <description>伊特鲁里亚字母借自希腊字母，约公元前 8—前 7 世纪出现在意大利中部。它早期从右到左书写，后来多从左到右。伊特鲁里亚语在罗马扩张后逐渐消亡，但字母通过拉丁字母活了下来。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>印度河文明</title>
-      <link>https://lexcn.com/atlas/south-asia/</link>
-      <guid isPermaLink="true">https://lexcn.com/atlas/south-asia/</guid>
-      <description>在今天的巴基斯坦和印度西北部，印度河文明建起了哈拉帕、摩亨佐达罗等城市。它们有规划过的街道、排水系统、标准化砖块和印章，却没有留下可读的王名和法典。文字短、印章多、城市大，这个文明把权力藏在了看不见的地方。</description>
-      <category>文明</category>
-    </item>
-    <item>
-      <title>原始西奈文字</title>
-      <link>https://lexcn.com/scripts/proto-sinaitic/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/proto-sinaitic/</guid>
-      <description>二十几个从埃及符号简化来的记号，被认为是字母表的远祖。它的读法仍有争议，但“取首音”的原则改变了文字史。</description>
-      <category>文字系统</category>
-    </item>
-    <item>
-      <title>藏文</title>
-      <link>https://lexcn.com/scripts/tibetan/</link>
-      <guid isPermaLink="true">https://lexcn.com/scripts/tibetan/</guid>
-      <description>藏文在 7 世纪由吞弥·桑布扎参照婆罗米系文字创制，用来翻译佛经。它随吐蕃帝国扩张到敦煌和中亚，今天仍是藏语和藏传佛教的核心文字。</description>
-      <category>文字系统</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>纸草卷：一本书为什么不能翻页</title>
@@ -1217,13 +981,95 @@
       <guid isPermaLink="true">https://lexcn.com/stories/papyrus-roll/</guid>
       <description>古代地中海的书，不是“册”，是“卷”。纸草茎切成薄片，压成纸，粘成长卷，卷在木轴上。读者一手持轴，一手展卷，读完一段，再卷回去。卷书没有页码，没有封面，没有书脊；它靠“连续”保存文本，也靠“连续”限制阅读。</description>
       <category>记账的人</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>最后一块楔形文字泥板</title>
-      <link>https://lexcn.com/artifacts/last-cuneiform-tablet/</link>
-      <guid isPermaLink="true">https://lexcn.com/artifacts/last-cuneiform-tablet/</guid>
-      <description>目前可断代的最晚楔形文字文本，内容是一份天文历表。它标志着一种三千年文字传统的终点。</description>
-      <category>实物</category>
+      <title>最后一位会写楔形文字的人</title>
+      <link>https://lexcn.com/stories/last-cuneiform-scribe/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/last-cuneiform-scribe/</guid>
+      <description>公元 75 年，巴比伦还有人用楔形文字抄写月亮的轨迹。此后，再没有一块可以断代的泥板。一种活了三千年的文字，是这样结束的。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>阿卡德语的最后一份账单</title>
+      <link>https://lexcn.com/stories/akkadian-last-word/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/akkadian-last-word/</guid>
+      <description>阿卡德语曾是古代近东的通用语，从波斯湾传到地中海。它用楔形文字写在泥板上，被国王、商人、祭司和天文学家使用。可是当阿拉米字母写在纸草和羊皮上时，楔形文字越来越像一门专门手艺。阿卡德语没有在一夜之间死去，它只是从日常账本里一点点消失。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>烧剩的四本书</title>
+      <link>https://lexcn.com/stories/maya-books/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/maya-books/</guid>
+      <description>1562 年 7 月，西班牙主教迭戈·德·兰达在尤卡坦的马尼广场下令烧毁玛雅人的书。火焰吞掉了成堆的树皮纸抄本，只有四部逃过劫难，散落在德累斯顿、马德里、巴黎和墨西哥城。五百年后，这四本书成了理解玛雅文字和天文学最珍贵的入口；而下令烧书的人，也留下了一份破译玛雅文字的关键记录。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>科普特语：埃及的最后一种本土语言</title>
+      <link>https://lexcn.com/stories/coptic-language/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/coptic-language/</guid>
+      <description>古埃及语用圣书字、僧侣体、世俗体写了几千年。公元 3 世纪以后，埃及人改用希腊字母加几个本土符号书写自己的语言，这就是科普特文。它让埃及语更容易学习，也让基督教文本大量流传。阿拉伯征服后，科普特语逐渐被阿拉伯语取代，今天只在教堂礼仪中保留。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>哥特语：一本圣经，救了一种语言</title>
+      <link>https://lexcn.com/stories/gothic/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/gothic/</guid>
+      <description>4 世纪，哥特主教乌尔菲拉（Wulfila）为翻译《圣经》，用希腊字母、拉丁字母和卢恩字母拼出一套哥特字母。哥特语因此有了自己的书写传统。哥特王国灭亡后，哥特语逐渐消失，但《银色圣经》等抄本保存了它，让现代学者还能重建这门语言。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>伊特鲁里亚语：罗马人学走了字母，却没学会话</title>
+      <link>https://lexcn.com/stories/etruscan/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/etruscan/</guid>
+      <description>伊特鲁里亚人生活在意大利中部，公元前 8—前 3 世纪达到鼎盛。他们从希腊人那里借来字母，留下了一万三千多条铭文。但大多数铭文很短：名字、头衔、祭品。伊特鲁里亚语是一种孤立语言，没有已知的亲属；罗马扩张后，它被拉丁语取代，只留下字母和几座墓。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>四本幸存的书：玛雅抄本如何躲过焚书</title>
+      <link>https://lexcn.com/stories/maya-survivors/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/maya-survivors/</guid>
+      <description>1562 年，西班牙主教兰达在玛尼城烧掉了大量玛雅抄本。今天，世界上只剩四本玛雅抄本：德累斯顿、马德里、巴黎、格罗利尔。它们用树皮纸做成，涂着白灰，画着神、历法和金星运行表。它们不是“超自然密码”，而是玛雅书吏的天文、占卜和仪式手册。四本书能留下来，靠的是偶然、收藏和一点运气。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>贝奥武夫：一场大火救了一首诗</title>
+      <link>https://lexcn.com/stories/beowulf-manuscript/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/beowulf-manuscript/</guid>
+      <description>《贝奥武夫》是古英语史诗，3,182 行，约 1000 年成书。它只存于一份抄本，1731 年伦敦 Cotton 图书馆大火，抄本边缘被烧焦、装订收缩，字母脱落。19 世纪学者用化学试剂处理，反而加速损坏。今天，它靠数字化影像和文本校勘“活着”。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>死海古卷：沙漠洞穴里的两千年</title>
+      <link>https://lexcn.com/stories/dead-sea-scrolls/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/dead-sea-scrolls/</guid>
+      <description>1947 年，一个贝都因牧羊人在死海西北岸的库姆兰洞穴里，发现了装在手提罐里的羊皮纸卷。此后十年，考古学家在十一个洞穴中找到约 900 份抄本、数万块碎片。它们比《西奈抄本》早一千年，让我们看到圣经文本在“定本”之前的样子。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>一个词根，走了半个非洲</title>
+      <link>https://lexcn.com/stories/bantu-expansion/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/bantu-expansion/</guid>
+      <description>今天非洲中南部有五百多种班图语言，从喀麦隆边境一直排到南非。它们共享一套名词类别前缀，也共享“人”这个词根 *-ntʊ。语言比较、陶器和作物遗存拼出一条持续两千多年的扩散路径；但“班图扩张”不是一支军队的征服，而是农人、铁匠、渔民和小型社群在森林、河谷与湖岸之间慢慢挪动。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>哥特字母：乌尔菲拉为圣经造的字</title>
+      <link>https://lexcn.com/stories/gothic-script-story/</link>
+      <guid isPermaLink="true">https://lexcn.com/stories/gothic-script-story/</guid>
+      <description>4 世纪，乌尔菲拉为哥特语设计了一套字母，用来翻译圣经。哥特字母随哥特王国和阿里乌派教会消失，但《银色抄本》等写本保存了最早的日耳曼语长文本。</description>
+      <category>消失与残留</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
