@@ -5,7 +5,7 @@
     <link>https://lexcn.com</link>
     <description>以文字、词源、铭文和语言接触为证据，追踪人群、政体与文明的来源和演化。从乌鲁克的泥板到今天的码位，文字是人群接触留下的化石。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:25:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:49:41 GMT</lastBuildDate>
     <atom:link href="https://lexcn.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>阿卡德语</title>
@@ -30,8 +30,8 @@
     </item>
     <item>
       <title>阿兹特克</title>
-      <link>https://lexcn.com/civilizations/aztec/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/aztec/</guid>
+      <link>https://lexcn.com/atlas/americas/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/americas/</guid>
       <description>阿兹特克人在特斯科科湖的岛上建起特诺奇蒂特兰，用图画、借音符号和口述传统管理一个庞大的贡赋帝国。他们没有字母表，却能把地名、人名、日期和贡品写进抄本。1521 年西班牙人攻陷都城，图画文字在殖民统治下继续使用了一代人的时间，然后慢慢退出行政舞台。</description>
       <category>文明</category>
     </item>
@@ -44,8 +44,8 @@
     </item>
     <item>
       <title>巴比伦尼亚</title>
-      <link>https://lexcn.com/civilizations/babylonia/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/babylonia/</guid>
+      <link>https://lexcn.com/atlas/mesopotamia/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/mesopotamia/</guid>
       <description>两河下游的巴比伦城，先后成为汉谟拉比、尼布甲尼撒和晚期天文学家的舞台。楔形文字在这里走到了终点。</description>
       <category>文明</category>
     </item>
@@ -877,8 +877,8 @@
     </item>
     <item>
       <title>腓尼基</title>
-      <link>https://lexcn.com/civilizations/phoenicia/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/phoenicia/</guid>
+      <link>https://lexcn.com/atlas/mesopotamia/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/mesopotamia/</guid>
       <description>黎凡特海岸的城邦联盟，没有大帝国，却把字母表带到了整个地中海。</description>
       <category>文明</category>
     </item>
@@ -898,8 +898,8 @@
     </item>
     <item>
       <title>古埃及</title>
-      <link>https://lexcn.com/civilizations/egypt/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/egypt/</guid>
+      <link>https://lexcn.com/atlas/nile/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/nile/</guid>
       <description>从早王朝到托勒密王朝，埃及留下了世界上最庞大的图画文字档案，也留下了破译它的钥匙。</description>
       <category>文明</category>
     </item>
@@ -996,8 +996,8 @@
     </item>
     <item>
       <title>玛雅</title>
-      <link>https://lexcn.com/civilizations/maya-civilization/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/maya-civilization/</guid>
+      <link>https://lexcn.com/atlas/americas/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/americas/</guid>
       <description>玛雅不是一个统一帝国，而是上百个城邦共享一套文字、历法和宗教传统。蒂卡尔、帕伦克、科潘的国王把出生、即位、战争和婚姻刻在石碑上。19 世纪的人以为那是消失的文明，20 世纪的破译让石头上的名字重新变成了历史。</description>
       <category>文明</category>
     </item>
@@ -1059,8 +1059,8 @@
     </item>
     <item>
       <title>商</title>
-      <link>https://lexcn.com/civilizations/shang/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/shang/</guid>
+      <link>https://lexcn.com/atlas/east-asia/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/east-asia/</guid>
       <description>商代晚期的安阳殷墟，留下了十万片以上的甲骨。文字在这里服务于王权和祭祀，也留下了中国最早的成熟书面语。</description>
       <category>文明</category>
     </item>
@@ -1080,8 +1080,8 @@
     </item>
     <item>
       <title>苏美尔</title>
-      <link>https://lexcn.com/civilizations/sumer/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/sumer/</guid>
+      <link>https://lexcn.com/atlas/mesopotamia/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/mesopotamia/</guid>
       <description>位于两河下游的城邦文明，发明了楔形文字，也发明了以神庙为中心的再分配经济。</description>
       <category>文明</category>
     </item>
@@ -1192,8 +1192,8 @@
     </item>
     <item>
       <title>印度河文明</title>
-      <link>https://lexcn.com/civilizations/indus-valley/</link>
-      <guid isPermaLink="true">https://lexcn.com/civilizations/indus-valley/</guid>
+      <link>https://lexcn.com/atlas/south-asia/</link>
+      <guid isPermaLink="true">https://lexcn.com/atlas/south-asia/</guid>
       <description>在今天的巴基斯坦和印度西北部，印度河文明建起了哈拉帕、摩亨佐达罗等城市。它们有规划过的街道、排水系统、标准化砖块和印章，却没有留下可读的王名和法典。文字短、印章多、城市大，这个文明把权力藏在了看不见的地方。</description>
       <category>文明</category>
     </item>
